@@ -1,5 +1,5 @@
 :HL["/boardroom-labs/_next/static/chunks/2wnliavdk2b_q.css","style"]
-:HL["/boardroom-labs/_next/static/chunks/162nhr7uzk3-e.css","style"]
+:HL["/boardroom-labs/_next/static/chunks/0e3dth2fh3b3y.css","style"]
 :HL["/boardroom-labs/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/boardroom-labs/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"admin","param":null,"prefetchHints":0,"slots":{"children":{"name":"operations","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"M7SEfCbl0EPh5xU-Kh565"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"admin","param":null,"prefetchHints":0,"slots":{"children":{"name":"operations","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"E73vo3nOu5EPruSpr9LlQ"}
