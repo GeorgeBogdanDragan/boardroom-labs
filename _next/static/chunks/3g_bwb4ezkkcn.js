@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,89623,e=>{"use strict";var i=e.i(61974);e.s(["generateCrisisOptionsViaAi",0,(...e)=>(0,i.callEdge)("crisis.generateOptions",...e),"generateMarketSignalViaAi",0,(...e)=>(0,i.callEdge)("crisis.generateMarketSignal",...e)])}]);
