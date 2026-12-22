@@ -2,4 +2,4 @@
 2:I[39756,["/boardroom-labs/_next/static/chunks/31z3mnl9srymx.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/43w3hxdurno82.js"],"default"]
 3:I[37457,["/boardroom-labs/_next/static/chunks/31z3mnl9srymx.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/43w3hxdurno82.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"hJmS878vYurMS07R6Pn-o"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"7HjmXT1L2ng3jVpSuVB1_"}
