@@ -3,7 +3,7 @@
 3:I[78928,["/boardroom-labs/_next/static/chunks/31z3mnl9srymx.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/43w3hxdurno82.js","/boardroom-labs/_next/static/chunks/1wp6aa8eoa_mg.js","/boardroom-labs/_next/static/chunks/3dyum38trs0zq.js"],"default"]
 6:I[97367,["/boardroom-labs/_next/static/chunks/31z3mnl9srymx.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/43w3hxdurno82.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/boardroom-labs/_next/static/chunks/1wp6aa8eoa_mg.js","async":true}],["$","script","script-1",{"src":"/boardroom-labs/_next/static/chunks/3dyum38trs0zq.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"VsfD_jkNTWgI7PezWZaL6"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/boardroom-labs/_next/static/chunks/1wp6aa8eoa_mg.js","async":true}],["$","script","script-1",{"src":"/boardroom-labs/_next/static/chunks/3dyum38trs0zq.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"hJmS878vYurMS07R6Pn-o"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
