@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[47257,["/boardroom-labs/_next/static/chunks/1iqno6k0m5dtj.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/0uplv7eflxsy_.js"],"ClientPageRoot"]
-3:I[58827,["/boardroom-labs/_next/static/chunks/1iqno6k0m5dtj.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/0uplv7eflxsy_.js","/boardroom-labs/_next/static/chunks/3jq5zd_d-bpoj.js","/boardroom-labs/_next/static/chunks/3dyum38trs0zq.js","/boardroom-labs/_next/static/chunks/3cj9p54vu2_hd.js","/boardroom-labs/_next/static/chunks/0240oqtyfl5wn.js"],"default"]
-6:I[97367,["/boardroom-labs/_next/static/chunks/1iqno6k0m5dtj.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/0uplv7eflxsy_.js"],"OutletBoundary"]
+2:I[47257,["/boardroom-labs/_next/static/chunks/1iqno6k0m5dtj.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/3ynhisfe5b1t_.js"],"ClientPageRoot"]
+3:I[58827,["/boardroom-labs/_next/static/chunks/1iqno6k0m5dtj.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/3ynhisfe5b1t_.js","/boardroom-labs/_next/static/chunks/1fwril4uga10b.js","/boardroom-labs/_next/static/chunks/3lul5nqdo04r_.js","/boardroom-labs/_next/static/chunks/3cj9p54vu2_hd.js","/boardroom-labs/_next/static/chunks/3mocf5477vljs.js"],"default"]
+6:I[97367,["/boardroom-labs/_next/static/chunks/1iqno6k0m5dtj.js","/boardroom-labs/_next/static/chunks/1-8s9_t85wwr4.js","/boardroom-labs/_next/static/chunks/3ynhisfe5b1t_.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/boardroom-labs/_next/static/chunks/0240oqtyfl5wn.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"mEXwAvb7_LHg45YqHQUAB"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/boardroom-labs/_next/static/chunks/3mocf5477vljs.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"CMac0fNFn6g2KWQY1aMiA"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
