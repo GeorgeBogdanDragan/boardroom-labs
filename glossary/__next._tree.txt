@@ -4,4 +4,4 @@
 :HL["/boardroom-labs/_next/static/media/inter_romanian_wght_normal.p.2kwapyh8c8o6h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"glossary","h":96,"c":"$Q2"}]]
-0:{"b":"lmG_M6V8yu5r8L9XKOPzX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gMDZfp-dxz_hth36qpwYo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
