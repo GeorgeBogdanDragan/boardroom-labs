@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,84279,a=>{"use strict";var b=a.i(20755);a.s(["createClient",0,async function(){return(0,b.createClient)()}])}]);
